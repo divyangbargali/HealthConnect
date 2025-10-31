@@ -16,7 +16,8 @@ export default function RootLayout() {
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
+        <Stack.Screen name="patientScreen" options={{ presentation: 'modal', title: 'Patient', headerShown: false }} />
+        <Stack.Screen name="doctorScreen" options={{ presentation: 'modal', title: 'Doctor', headerShown: false }} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>
